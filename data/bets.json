@@ -1,0 +1,27 @@
+[
+  {
+    "date": "2026-11-28",
+    "league": "NBA",
+    "ticket": "G16299209",
+    "type": "single",
+    "odds": -175,
+    "stake": 20,
+    "toWin": 11.49,
+    "result": "pending",
+    "pl": 0,
+    "legs": [
+      {
+        "player": "Marcus Smart",
+        "team": "Houston Rockets",
+        "opponent": "Philadelphia 76ers",
+        "market": "Assists",
+        "side": "Over",
+        "line": 1.5,
+        "odds": -175,
+        "playerId": 203935,
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/203935.png",
+        "result": "pending"
+      }
+    ]
+  }
+]
