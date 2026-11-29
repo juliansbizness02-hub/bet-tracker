@@ -22,6 +22,43 @@
         "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/203935.png",
         "result": "pending"
       }
+    ],
+    "placedBy": "Jordan"
+  },
+  {
+    "date": "2026-11-28",
+    "league": "NHL",
+    "ticket": "G16274999",
+    "type": "parlay",
+    "odds": 202,
+    "stake": 5,
+    "toWin": 10.13,
+    "result": "pending",
+    "pl": 0,
+    "placedBy": "Leo",
+    "legs": [
+      {
+        "player": "Brandon Hagel",
+        "team": "Tampa Bay Lightning",
+        "opponent": "Florida Panthers",
+        "market": "Shots on Goal",
+        "side": "Over",
+        "line": 2.5,
+        "odds": -116,
+        "headshotUrl": "https://assets.nhle.com/mugs/nhl/latest/8477392.png",
+        "result": "pending"
+      },
+      {
+        "player": "Mikhail Sergachev",
+        "team": "Utah Mammoth",
+        "opponent": "Dallas Stars",
+        "market": "Shots on Goal",
+        "side": "Over",
+        "line": 1.5,
+        "odds": -160,
+        "headshotUrl": "https://assets.nhle.com/mugs/nhl/latest/8479410.png",
+        "result": "win"
+      }
     ]
   }
 ]
