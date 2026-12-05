@@ -7,8 +7,8 @@
     "odds": -175,
     "stake": 20,
     "toWin": 11.49,
-    "result": "pending",
-    "pl": 0,
+    "result": "win",
+    "pl": 11.49,
     "legs": [
       {
         "player": "Marcus Smart",
@@ -20,7 +20,7 @@
         "odds": -175,
         "playerId": 203935,
         "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/203935.png",
-        "result": "pending"
+        "result": "win"
       }
     ],
     "placedBy": "Jordan"
@@ -33,8 +33,8 @@
     "odds": 202,
     "stake": 5,
     "toWin": 10.13,
-    "result": "pending",
-    "pl": 0,
+    "result": "win",
+    "pl": 3.13,
     "placedBy": "Leo",
     "legs": [
       {
@@ -46,7 +46,8 @@
         "line": 2.5,
         "odds": -116,
         "headshotUrl": "https://assets.nhle.com/mugs/nhl/latest/8479542.png",
-        "result": "pending"
+        "result": "push",
+        "playerId": 8479542
       },
       {
         "player": "Mikhail Sergachev",
@@ -57,6 +58,107 @@
         "line": 1.5,
         "odds": -160,
         "headshotUrl": "https://assets.nhle.com/mugs/nhl/latest/8479410.png",
+        "result": "win",
+        "playerId": 8479410
+      }
+    ]
+  },
+  {
+    "date": "2026-11-28",
+    "league": "NFL",
+    "ticket": "G16305906",
+    "type": "parlay",
+    "odds": 115,
+    "stake": 5,
+    "toWin": 5.78,
+    "result": "win",
+    "pl": 5.78,
+    "placedBy": "Brady",
+    "legs": [
+      {
+        "player": "Stefon Diggs",
+        "team": "Washington Commanders",
+        "opponent": "Arizona Cardinals",
+        "market": "Receiving Yards",
+        "side": "Over",
+        "line": 29.5,
+        "odds": -261,
+        "playerId": 2976212,
+        "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/2976212.png",
+        "result": "win"
+      },
+      {
+        "player": "Ashton Jeanty",
+        "team": "Las Vegas Raiders",
+        "opponent": "Cleveland Browns",
+        "market": "Receptions",
+        "side": "Over",
+        "line": 2.5,
+        "odds": -287,
+        "playerId": 4890973,
+        "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4890973.png",
+        "result": "win"
+      },
+      {
+        "player": "Trey McBride",
+        "team": "Arizona Cardinals",
+        "opponent": "Washington Commanders",
+        "market": "Receptions",
+        "side": "Over",
+        "line": 4.5,
+        "odds": -559,
+        "playerId": 4361307,
+        "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4361307.png",
+        "result": "win"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-28",
+    "league": "NFL",
+    "ticket": "G16305965",
+    "type": "parlay",
+    "odds": 158,
+    "stake": 5,
+    "toWin": 7.91,
+    "result": "win",
+    "pl": 7.91,
+    "placedBy": "Brady",
+    "legs": [
+      {
+        "player": "Bijan Robinson",
+        "team": "Atlanta Falcons",
+        "opponent": "Minnesota Vikings",
+        "market": "Rushing Yards",
+        "side": "Over",
+        "line": 59.5,
+        "odds": -233,
+        "playerId": 4430807,
+        "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4430807.png",
+        "result": "win"
+      },
+      {
+        "player": "Jaxon Smith-Njigba",
+        "team": "Seattle Seahawks",
+        "opponent": "San Francisco 49ers",
+        "market": "Receiving Yards",
+        "side": "Over",
+        "line": 69.5,
+        "odds": -327,
+        "playerId": 4430878,
+        "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4430878.png",
+        "result": "win"
+      },
+      {
+        "player": "Stefon Diggs",
+        "team": "Washington Commanders",
+        "opponent": "Arizona Cardinals",
+        "market": "Receiving Yards",
+        "side": "Over",
+        "line": 29.5,
+        "odds": -261,
+        "playerId": 2976212,
+        "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/2976212.png",
         "result": "win"
       }
     ]
