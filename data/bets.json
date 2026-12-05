@@ -162,5 +162,43 @@
         "result": "win"
       }
     ]
+  },
+  {
+    "date": "2026-12-05",
+    "league": "NBA",
+    "ticket": "G16679608",
+    "type": "parlay",
+    "odds": "+210",
+    "stake": 5,
+    "toWin": 10.54,
+    "result": "pending",
+    "pl": 0,
+    "placedBy": "Jordan",
+    "legs": [
+      {
+        "player": "Sam Hauser",
+        "team": "BOS",
+        "opponent": "DET",
+        "market": "three-pointers made",
+        "side": "over",
+        "line": 1.5,
+        "odds": "-158",
+        "playerId": "4065804",
+        "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4065804.png",
+        "result": "pending"
+      },
+      {
+        "player": "Neemias Queta",
+        "team": "BOS",
+        "opponent": "DET",
+        "market": "points",
+        "side": "over",
+        "line": 9.5,
+        "odds": "+100",
+        "playerId": "4397424",
+        "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4397424.png",
+        "result": "pending"
+      }
+    ]
   }
 ]
