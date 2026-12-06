@@ -596,5 +596,149 @@
         "result": "pending"
       }
     ]
-  }
+  },
+{
+  "date": "2026-12-06",
+  "league": "NFL",
+  "ticket": "G16765049",
+  "type": "parlay",
+  "odds": 263,
+  "stake": 5,
+  "toWin": 13.18,
+  "result": "pending",
+  "pl": 0,
+  "placedBy": "Brady",
+  "legs": [
+    {
+      "player": "Pat Bryant",
+      "team": "Denver Broncos",
+      "opponent": "Miami Dolphins",
+      "market": "Receiving Yards",
+      "side": "Over",
+      "line": 24.5,
+      "playerId": 4600981,
+      "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4600981.png",
+      "result": "pending"
+    },
+    {
+      "player": "Trey McBride",
+      "team": "Arizona Cardinals",
+      "opponent": "Philadelphia Eagles",
+      "market": "Receptions",
+      "side": "Over",
+      "line": 6.5,
+      "playerId": 4361307,
+      "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4361307.png",
+      "result": "pending"
+    }
+  ]
+},
+{
+  "date": "2026-12-06",
+  "league": "NFL",
+  "ticket": "G16765376",
+  "type": "parlay",
+  "odds": 151,
+  "stake": 5,
+  "toWin": 7.59,
+  "result": "pending",
+  "pl": 0,
+  "placedBy": "Brady",
+  "legs": [
+    {
+      "player": "Pat Bryant",
+      "team": "Denver Broncos",
+      "opponent": "Miami Dolphins",
+      "market": "Receiving Yards",
+      "side": "Over",
+      "line": 24.5,
+      "playerId": 4600981,
+      "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4600981.png",
+      "result": "pending"
+    },
+    {
+      "player": "Bryce Young",
+      "team": "Carolina Panthers",
+      "opponent": "Minnesota Vikings",
+      "market": "Passing Touchdowns",
+      "side": "Over",
+      "line": 0.5,
+      "playerId": 4685720,
+      "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4685720.png",
+      "result": "pending"
+    }
+  ]
+},
+{
+  "date": "2026-12-06",
+  "league": "NFL",
+  "ticket": "G16765534",
+  "type": "parlay",
+  "odds": 163,
+  "stake": 5,
+  "toWin": 8.20,
+  "result": "pending",
+  "pl": 0,
+  "placedBy": "Brady",
+  "legs": [
+    {
+      "player": "Bryce Young",
+      "team": "Carolina Panthers",
+      "opponent": "Minnesota Vikings",
+      "market": "Passing Touchdowns",
+      "side": "Over",
+      "line": 0.5,
+      "playerId": 4685720,
+      "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4685720.png",
+      "result": "pending"
+    },
+    {
+      "player": "Trey McBride",
+      "team": "Arizona Cardinals",
+      "opponent": "Philadelphia Eagles",
+      "market": "Receptions",
+      "side": "Over",
+      "line": 6.5,
+      "playerId": 4361307,
+      "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4361307.png",
+      "result": "pending"
+    }
+  ]
+},
+{
+  "date": "2026-12-06",
+  "league": "NFL",
+  "ticket": "G16766087",
+  "type": "parlay",
+  "odds": 215,
+  "stake": 5,
+  "toWin": 10.79,
+  "result": "pending",
+  "pl": 0,
+  "placedBy": "Brady",
+  "legs": [
+    {
+      "player": "Chuba Hubbard",
+      "team": "Carolina Panthers",
+      "opponent": "Minnesota Vikings",
+      "market": "Rushing Yards",
+      "side": "Over",
+      "line": 72.5,
+      "playerId": 4241416,
+      "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4241416.png",
+      "result": "pending"
+    },
+    {
+      "player": "Hunter Henry",
+      "team": "New England Patriots",
+      "opponent": "Buffalo Bills",
+      "market": "Receptions",
+      "side": "Over",
+      "line": 2.5,
+      "playerId": 3046439,
+      "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3046439.png",
+      "result": "pending"
+    }
+  ]
+}
 ]
