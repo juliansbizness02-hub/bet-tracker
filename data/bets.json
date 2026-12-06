@@ -200,5 +200,401 @@
         "result": "pending"
       }
     ]
+  },
+  {
+    "date": "2026-12-06",
+    "league": "NFL",
+    "ticket": "G16695960",
+    "type": "parlay",
+    "odds": 160,
+    "stake": 5,
+    "toWin": 8.04,
+    "result": "pending",
+    "pl": 0,
+    "placedBy": "Brady",
+    "legs": [
+      {
+        "player": "Caleb Williams",
+        "team": "Chicago Bears",
+        "opponent": "Jacksonville Jaguars",
+        "market": "Passing Completions",
+        "side": "Over",
+        "line": 18.5,
+        "playerId": 4431611,
+        "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4431611.png",
+        "result": "pending"
+      },
+      {
+        "player": "Cam Ward",
+        "team": "Tennessee Titans",
+        "opponent": "Washington Commanders",
+        "market": "Passing Completions",
+        "side": "Over",
+        "line": 17.5,
+        "playerId": 4688380,
+        "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4688380.png",
+        "result": "pending"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "league": "NFL",
+    "ticket": "G16695976",
+    "type": "parlay",
+    "odds": 174,
+    "stake": 5,
+    "toWin": 8.71,
+    "result": "pending",
+    "pl": 0,
+    "placedBy": "Brady",
+    "legs": [
+      {
+        "player": "Cam Ward",
+        "team": "Tennessee Titans",
+        "opponent": "Washington Commanders",
+        "market": "Passing Completions",
+        "side": "Over",
+        "line": 17.5,
+        "playerId": 4688380,
+        "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4688380.png",
+        "result": "pending"
+      },
+      {
+        "player": "Chase Brown",
+        "team": "Cincinnati Bengals",
+        "opponent": "Cleveland Browns",
+        "market": "Rushing Yards",
+        "side": "Over",
+        "line": 37.5,
+        "playerId": 4362238,
+        "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4362238.png",
+        "result": "pending"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "league": "NFL",
+    "ticket": "G16695987",
+    "type": "parlay",
+    "odds": 234,
+    "stake": 5,
+    "toWin": 11.74,
+    "result": "pending",
+    "pl": 0,
+    "placedBy": "Brady",
+    "legs": [
+      {
+        "player": "Jayden Daniels",
+        "team": "Washington Commanders",
+        "opponent": "Tennessee Titans",
+        "market": "Passing Completions",
+        "side": "Over",
+        "line": 17.5,
+        "playerId": 4426348,
+        "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4426348.png",
+        "result": "pending"
+      },
+      {
+        "player": "Harold Fannin Jr.",
+        "team": "Cleveland Browns",
+        "opponent": "Cincinnati Bengals",
+        "market": "Receiving Yards",
+        "side": "Over",
+        "line": 41.5,
+        "playerId": 5083076,
+        "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5083076.png",
+        "result": "pending"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "league": "NFL",
+    "ticket": "G16696526",
+    "type": "parlay",
+    "odds": 256,
+    "stake": 5,
+    "toWin": 12.84,
+    "result": "pending",
+    "pl": 0,
+    "placedBy": "Brady",
+    "legs": [
+      {
+        "player": "Charlie Kolar",
+        "team": "Los Angeles Chargers",
+        "opponent": "Tampa Bay Buccaneers",
+        "market": "Receiving Yards",
+        "side": "Over",
+        "line": 10.5,
+        "playerId": 4241263,
+        "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4241263.png",
+        "result": "pending"
+      },
+      {
+        "player": "Trevor Lawrence",
+        "team": "Jacksonville Jaguars",
+        "opponent": "Chicago Bears",
+        "market": "Passing Yards",
+        "side": "Over",
+        "line": 219.5,
+        "playerId": 4360310,
+        "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4360310.png",
+        "result": "pending"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "league": "NFL",
+    "ticket": "G16696532",
+    "type": "parlay",
+    "odds": 106,
+    "stake": 5,
+    "toWin": 5.3,
+    "result": "pending",
+    "pl": 0,
+    "placedBy": "Brady",
+    "legs": [
+      {
+        "player": "Christian McCaffrey",
+        "team": "San Francisco 49ers",
+        "opponent": "New York Giants",
+        "market": "Anytime TD",
+        "side": "",
+        "line": null,
+        "playerId": 3117251,
+        "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3117251.png",
+        "result": "pending"
+      },
+      {
+        "player": "Bucky Irving",
+        "team": "Tampa Bay Buccaneers",
+        "opponent": "Los Angeles Chargers",
+        "market": "Anytime TD",
+        "side": "",
+        "line": null,
+        "playerId": 4596448,
+        "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4596448.png",
+        "result": "pending"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "league": "NFL",
+    "ticket": "G16696670",
+    "type": "parlay",
+    "odds": 256,
+    "stake": 5,
+    "toWin": 12.84,
+    "result": "pending",
+    "pl": 0,
+    "placedBy": "Brady",
+    "legs": [
+      {
+        "player": "Jayden Daniels",
+        "team": "Washington Commanders",
+        "opponent": "Tennessee Titans",
+        "market": "Passing Yards",
+        "side": "Over",
+        "line": 187.5,
+        "playerId": 4426348,
+        "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4426348.png",
+        "result": "pending"
+      },
+      {
+        "player": "Caleb Williams",
+        "team": "Chicago Bears",
+        "opponent": "Jacksonville Jaguars",
+        "market": "Passing Yards",
+        "side": "Over",
+        "line": 219.5,
+        "playerId": 4431611,
+        "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4431611.png",
+        "result": "pending"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "league": "NFL",
+    "ticket": "G16696698",
+    "type": "parlay",
+    "odds": 258,
+    "stake": 5,
+    "toWin": 12.92,
+    "result": "pending",
+    "pl": 0,
+    "placedBy": "Brady",
+    "legs": [
+      {
+        "player": "Cam Ward",
+        "team": "Tennessee Titans",
+        "opponent": "Washington Commanders",
+        "market": "Passing Yards",
+        "side": "Over",
+        "line": 176.5,
+        "playerId": 4688380,
+        "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4688380.png",
+        "result": "pending"
+      },
+      {
+        "player": "Charlie Kolar",
+        "team": "Los Angeles Chargers",
+        "opponent": "Tampa Bay Buccaneers",
+        "market": "Receiving Yards",
+        "side": "Over",
+        "line": 10.5,
+        "playerId": 4241263,
+        "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4241263.png",
+        "result": "pending"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "league": "NFL",
+    "ticket": "G16696720",
+    "type": "parlay",
+    "odds": 259,
+    "stake": 5,
+    "toWin": 12.95,
+    "result": "pending",
+    "pl": 0,
+    "placedBy": "Brady",
+    "legs": [
+      {
+        "player": "Treylon Burks",
+        "team": "Washington Commanders",
+        "opponent": "Tennessee Titans",
+        "market": "Receiving Yards",
+        "side": "Over",
+        "line": 24.5,
+        "playerId": 4567156,
+        "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4567156.png",
+        "result": "pending"
+      },
+      {
+        "player": "Trevor Lawrence",
+        "team": "Jacksonville Jaguars",
+        "opponent": "Chicago Bears",
+        "market": "Passing Yards",
+        "side": "Over",
+        "line": 219.5,
+        "playerId": 4360310,
+        "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4360310.png",
+        "result": "pending"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "league": "NFL",
+    "ticket": "G16696729",
+    "type": "parlay",
+    "odds": 253,
+    "stake": 5,
+    "toWin": 12.65,
+    "result": "pending",
+    "pl": 0,
+    "placedBy": "Brady",
+    "legs": [
+      {
+        "player": "Cam Ward",
+        "team": "Tennessee Titans",
+        "opponent": "Washington Commanders",
+        "market": "Passing Yards",
+        "side": "Over",
+        "line": 176.5,
+        "playerId": 4688380,
+        "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4688380.png",
+        "result": "pending"
+      },
+      {
+        "player": "Caleb Williams",
+        "team": "Chicago Bears",
+        "opponent": "Jacksonville Jaguars",
+        "market": "Passing Yards",
+        "side": "Over",
+        "line": 219.5,
+        "playerId": 4431611,
+        "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4431611.png",
+        "result": "pending"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "league": "NFL",
+    "ticket": "G16696754",
+    "type": "parlay",
+    "odds": 261,
+    "stake": 5,
+    "toWin": 13.07,
+    "result": "pending",
+    "pl": 0,
+    "placedBy": "Brady",
+    "legs": [
+      {
+        "player": "Jayden Daniels",
+        "team": "Washington Commanders",
+        "opponent": "Tennessee Titans",
+        "market": "Passing Yards",
+        "side": "Over",
+        "line": 187.5,
+        "playerId": 4426348,
+        "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4426348.png",
+        "result": "pending"
+      },
+      {
+        "player": "Charlie Kolar",
+        "team": "Los Angeles Chargers",
+        "opponent": "Tampa Bay Buccaneers",
+        "market": "Receiving Yards",
+        "side": "Over",
+        "line": 10.5,
+        "playerId": 4241263,
+        "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4241263.png",
+        "result": "pending"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "league": "NFL",
+    "ticket": "G16696745",
+    "type": "parlay",
+    "odds": 259,
+    "stake": 5,
+    "toWin": 13.0,
+    "result": "pending",
+    "pl": 0,
+    "placedBy": "Brady",
+    "legs": [
+      {
+        "player": "Treylon Burks",
+        "team": "Washington Commanders",
+        "opponent": "Tennessee Titans",
+        "market": "Receiving Yards",
+        "side": "Over",
+        "line": 24.5,
+        "playerId": 4567156,
+        "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4567156.png",
+        "result": "pending"
+      },
+      {
+        "player": "Caleb Williams",
+        "team": "Chicago Bears",
+        "opponent": "Jacksonville Jaguars",
+        "market": "Passing Yards",
+        "side": "Over",
+        "line": 219.5,
+        "playerId": 4431611,
+        "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4431611.png",
+        "result": "pending"
+      }
+    ]
   }
 ]
