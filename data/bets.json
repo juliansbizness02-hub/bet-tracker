@@ -171,8 +171,8 @@
     "odds": "+210",
     "stake": 5,
     "toWin": 10.54,
-    "result": "pending",
-    "pl": 0,
+    "result": "loss",
+    "pl": -5,
     "placedBy": "Jordan",
     "legs": [
       {
@@ -185,7 +185,8 @@
         "odds": "-158",
         "playerId": "4065804",
         "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4065804.png",
-        "result": "pending"
+        "result": "loss",
+        "actual": "0 threes made (0-2)"
       },
       {
         "player": "Neemias Queta",
@@ -197,7 +198,8 @@
         "odds": "+100",
         "playerId": "4397424",
         "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4397424.png",
-        "result": "pending"
+        "result": "win",
+        "actual": "10 points"
       }
     ]
   },
@@ -209,8 +211,8 @@
     "odds": 160,
     "stake": 5,
     "toWin": 8.04,
-    "result": "pending",
-    "pl": 0,
+    "result": "loss",
+    "pl": -5,
     "placedBy": "Brady",
     "legs": [
       {
@@ -222,7 +224,8 @@
         "line": 18.5,
         "playerId": 4431611,
         "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4431611.png",
-        "result": "pending"
+        "result": "loss",
+        "actual": "17 completions (17/34)"
       },
       {
         "player": "Cam Ward",
@@ -233,7 +236,8 @@
         "line": 17.5,
         "playerId": 4688380,
         "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4688380.png",
-        "result": "pending"
+        "result": "win",
+        "actual": "19 completions (19/25)"
       }
     ]
   },
@@ -245,8 +249,8 @@
     "odds": 174,
     "stake": 5,
     "toWin": 8.71,
-    "result": "pending",
-    "pl": 0,
+    "result": "loss",
+    "pl": -5,
     "placedBy": "Brady",
     "legs": [
       {
@@ -258,7 +262,8 @@
         "line": 17.5,
         "playerId": 4688380,
         "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4688380.png",
-        "result": "pending"
+        "result": "win",
+        "actual": "19 completions (19/25)"
       },
       {
         "player": "Chase Brown",
@@ -269,7 +274,8 @@
         "line": 37.5,
         "playerId": 4362238,
         "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4362238.png",
-        "result": "pending"
+        "result": "loss",
+        "actual": "26 rushing yards"
       }
     ]
   },
@@ -281,8 +287,8 @@
     "odds": 234,
     "stake": 5,
     "toWin": 11.74,
-    "result": "pending",
-    "pl": 0,
+    "result": "loss",
+    "pl": -5,
     "placedBy": "Brady",
     "legs": [
       {
@@ -294,7 +300,8 @@
         "line": 17.5,
         "playerId": 4426348,
         "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4426348.png",
-        "result": "pending"
+        "result": "loss",
+        "actual": "0 completions (0/4)"
       },
       {
         "player": "Harold Fannin Jr.",
@@ -305,7 +312,8 @@
         "line": 41.5,
         "playerId": 5083076,
         "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5083076.png",
-        "result": "pending"
+        "result": "win",
+        "actual": "61 receiving yards (5 catches)"
       }
     ]
   },
@@ -317,8 +325,8 @@
     "odds": 256,
     "stake": 5,
     "toWin": 12.84,
-    "result": "pending",
-    "pl": 0,
+    "result": "loss",
+    "pl": -5,
     "placedBy": "Brady",
     "legs": [
       {
@@ -330,7 +338,8 @@
         "line": 10.5,
         "playerId": 4241263,
         "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4241263.png",
-        "result": "pending"
+        "result": "loss",
+        "actual": "6 receiving yards (1 catch)"
       },
       {
         "player": "Trevor Lawrence",
@@ -341,7 +350,8 @@
         "line": 219.5,
         "playerId": 4360310,
         "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4360310.png",
-        "result": "pending"
+        "result": "loss",
+        "actual": "149 passing yards (18/38)"
       }
     ]
   },
@@ -353,8 +363,8 @@
     "odds": 106,
     "stake": 5,
     "toWin": 5.3,
-    "result": "pending",
-    "pl": 0,
+    "result": "win",
+    "pl": 5.3,
     "placedBy": "Brady",
     "legs": [
       {
@@ -366,7 +376,8 @@
         "line": null,
         "playerId": 3117251,
         "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3117251.png",
-        "result": "pending"
+        "result": "win",
+        "actual": "1 receiving TD"
       },
       {
         "player": "Bucky Irving",
@@ -377,7 +388,8 @@
         "line": null,
         "playerId": 4596448,
         "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4596448.png",
-        "result": "pending"
+        "result": "win",
+        "actual": "1 receiving TD"
       }
     ]
   },
@@ -389,8 +401,8 @@
     "odds": 256,
     "stake": 5,
     "toWin": 12.84,
-    "result": "pending",
-    "pl": 0,
+    "result": "loss",
+    "pl": -5,
     "placedBy": "Brady",
     "legs": [
       {
@@ -402,7 +414,8 @@
         "line": 187.5,
         "playerId": 4426348,
         "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4426348.png",
-        "result": "pending"
+        "result": "loss",
+        "actual": "0 passing yards"
       },
       {
         "player": "Caleb Williams",
@@ -413,7 +426,8 @@
         "line": 219.5,
         "playerId": 4431611,
         "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4431611.png",
-        "result": "pending"
+        "result": "win",
+        "actual": "234 passing yards"
       }
     ]
   },
@@ -425,8 +439,8 @@
     "odds": 258,
     "stake": 5,
     "toWin": 12.92,
-    "result": "pending",
-    "pl": 0,
+    "result": "loss",
+    "pl": -5,
     "placedBy": "Brady",
     "legs": [
       {
@@ -438,7 +452,8 @@
         "line": 176.5,
         "playerId": 4688380,
         "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4688380.png",
-        "result": "pending"
+        "result": "win",
+        "actual": "285 passing yards"
       },
       {
         "player": "Charlie Kolar",
@@ -449,7 +464,8 @@
         "line": 10.5,
         "playerId": 4241263,
         "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4241263.png",
-        "result": "pending"
+        "result": "loss",
+        "actual": "6 receiving yards (1 catch)"
       }
     ]
   },
@@ -461,8 +477,8 @@
     "odds": 259,
     "stake": 5,
     "toWin": 12.95,
-    "result": "pending",
-    "pl": 0,
+    "result": "loss",
+    "pl": -5,
     "placedBy": "Brady",
     "legs": [
       {
@@ -474,7 +490,8 @@
         "line": 24.5,
         "playerId": 4567156,
         "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4567156.png",
-        "result": "pending"
+        "result": "win",
+        "actual": "76 receiving yards (2 catches)"
       },
       {
         "player": "Trevor Lawrence",
@@ -485,7 +502,8 @@
         "line": 219.5,
         "playerId": 4360310,
         "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4360310.png",
-        "result": "pending"
+        "result": "loss",
+        "actual": "149 passing yards (18/38)"
       }
     ]
   },
@@ -497,8 +515,8 @@
     "odds": 253,
     "stake": 5,
     "toWin": 12.65,
-    "result": "pending",
-    "pl": 0,
+    "result": "win",
+    "pl": 12.65,
     "placedBy": "Brady",
     "legs": [
       {
@@ -510,7 +528,8 @@
         "line": 176.5,
         "playerId": 4688380,
         "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4688380.png",
-        "result": "pending"
+        "result": "win",
+        "actual": "285 passing yards"
       },
       {
         "player": "Caleb Williams",
@@ -521,7 +540,8 @@
         "line": 219.5,
         "playerId": 4431611,
         "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4431611.png",
-        "result": "pending"
+        "result": "win",
+        "actual": "234 passing yards"
       }
     ]
   },
@@ -533,8 +553,8 @@
     "odds": 261,
     "stake": 5,
     "toWin": 13.07,
-    "result": "pending",
-    "pl": 0,
+    "result": "loss",
+    "pl": -5,
     "placedBy": "Brady",
     "legs": [
       {
@@ -546,7 +566,8 @@
         "line": 187.5,
         "playerId": 4426348,
         "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4426348.png",
-        "result": "pending"
+        "result": "loss",
+        "actual": "0 passing yards"
       },
       {
         "player": "Charlie Kolar",
@@ -557,7 +578,8 @@
         "line": 10.5,
         "playerId": 4241263,
         "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4241263.png",
-        "result": "pending"
+        "result": "loss",
+        "actual": "6 receiving yards (1 catch)"
       }
     ]
   },
@@ -569,8 +591,8 @@
     "odds": 259,
     "stake": 5,
     "toWin": 13.0,
-    "result": "pending",
-    "pl": 0,
+    "result": "win",
+    "pl": 13.0,
     "placedBy": "Brady",
     "legs": [
       {
@@ -582,7 +604,8 @@
         "line": 24.5,
         "playerId": 4567156,
         "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4567156.png",
-        "result": "pending"
+        "result": "win",
+        "actual": "76 receiving yards (2 catches)"
       },
       {
         "player": "Caleb Williams",
@@ -593,184 +616,193 @@
         "line": 219.5,
         "playerId": 4431611,
         "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4431611.png",
-        "result": "pending"
+        "result": "win",
+        "actual": "234 passing yards"
       }
     ]
   },
-{
-  "date": "2026-12-06",
-  "league": "NFL",
-  "ticket": "G16765049",
-  "type": "parlay",
-  "odds": 263,
-  "stake": 5,
-  "toWin": 13.18,
-  "result": "pending",
-  "pl": 0,
-  "placedBy": "Brady",
-  "legs": [
-    {
-      "player": "Pat Bryant",
-      "team": "Denver Broncos",
-      "opponent": "Miami Dolphins",
-      "market": "Receiving Yards",
-      "side": "Over",
-      "line": 24.5,
-      "playerId": 4600981,
-      "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4600981.png",
-      "result": "pending"
-    },
-    {
-      "player": "Trey McBride",
-      "team": "Arizona Cardinals",
-      "opponent": "Philadelphia Eagles",
-      "market": "Receptions",
-      "side": "Over",
-      "line": 6.5,
-      "playerId": 4361307,
-      "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4361307.png",
-      "result": "pending"
-    }
-  ]
-},
-{
-  "date": "2026-12-06",
-  "league": "NFL",
-  "ticket": "G16765376",
-  "type": "parlay",
-  "odds": 151,
-  "stake": 5,
-  "toWin": 7.59,
-  "result": "pending",
-  "pl": 0,
-  "placedBy": "Brady",
-  "legs": [
-    {
-      "player": "Pat Bryant",
-      "team": "Denver Broncos",
-      "opponent": "Miami Dolphins",
-      "market": "Receiving Yards",
-      "side": "Over",
-      "line": 24.5,
-      "playerId": 4600981,
-      "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4600981.png",
-      "result": "pending"
-    },
-    {
-      "player": "Bryce Young",
-      "team": "Carolina Panthers",
-      "opponent": "Minnesota Vikings",
-      "market": "Passing Touchdowns",
-      "side": "Over",
-      "line": 0.5,
-      "playerId": 4685720,
-      "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4685720.png",
-      "result": "pending"
-    }
-  ]
-},
-{
-  "date": "2026-12-06",
-  "league": "NFL",
-  "ticket": "G16765534",
-  "type": "parlay",
-  "odds": 163,
-  "stake": 5,
-  "toWin": 8.20,
-  "result": "pending",
-  "pl": 0,
-  "placedBy": "Brady",
-  "legs": [
-    {
-      "player": "Bryce Young",
-      "team": "Carolina Panthers",
-      "opponent": "Minnesota Vikings",
-      "market": "Passing Touchdowns",
-      "side": "Over",
-      "line": 0.5,
-      "playerId": 4685720,
-      "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4685720.png",
-      "result": "pending"
-    },
-    {
-      "player": "Trey McBride",
-      "team": "Arizona Cardinals",
-      "opponent": "Philadelphia Eagles",
-      "market": "Receptions",
-      "side": "Over",
-      "line": 6.5,
-      "playerId": 4361307,
-      "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4361307.png",
-      "result": "pending"
-    }
-  ]
-},
-{
-  "date": "2026-12-06",
-  "league": "NFL",
-  "ticket": "G16766087",
-  "type": "parlay",
-  "odds": 215,
-  "stake": 5,
-  "toWin": 10.79,
-  "result": "pending",
-  "pl": 0,
-  "placedBy": "Brady",
-  "legs": [
-    {
-      "player": "Chuba Hubbard",
-      "team": "Carolina Panthers",
-      "opponent": "Minnesota Vikings",
-      "market": "Rushing Yards",
-      "side": "Over",
-      "line": 72.5,
-      "playerId": 4241416,
-      "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4241416.png",
-      "result": "pending"
-    },
-    {
-      "player": "Hunter Henry",
-      "team": "New England Patriots",
-      "opponent": "Buffalo Bills",
-      "market": "Receptions",
-      "side": "Over",
-      "line": 2.5,
-      "playerId": 3046439,
-      "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3046439.png",
-      "result": "pending"
-    }
-  ]
-},
-{
-  "date": "2026-12-06",
-  "league": "NFL",
-  "ticket": "1564741424",
-  "type": "parlay",
-  "odds": -120,
-  "stake": 24,
-  "toWin": 20,
-  "result": "pending",
-  "pl": 0,
-  "placedBy": "Brady",
-  "legs": [
-    {
-      "player": "Pittsburgh Steelers",
-      "team": "Pittsburgh Steelers",
-      "opponent": "Houston Texans",
-      "market": "+8 (6-point teaser)",
-      "side": "",
-      "line": null,
-      "result": "pending"
-    },
-    {
-      "player": "HOU/PIT",
-      "team": "Houston Texans",
-      "opponent": "Pittsburgh Steelers",
-      "market": "Under 42 (6-point teaser)",
-      "side": "",
-      "line": null,
-      "result": "pending"
-    }
-  ]
-}
+  {
+    "date": "2026-12-06",
+    "league": "NFL",
+    "ticket": "G16765049",
+    "type": "parlay",
+    "odds": 263,
+    "stake": 5,
+    "toWin": 13.18,
+    "result": "loss",
+    "pl": -5,
+    "placedBy": "Brady",
+    "legs": [
+      {
+        "player": "Pat Bryant",
+        "team": "Denver Broncos",
+        "opponent": "Miami Dolphins",
+        "market": "Receiving Yards",
+        "side": "Over",
+        "line": 24.5,
+        "playerId": 4600981,
+        "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4600981.png",
+        "result": "win",
+        "actual": "115 receiving yards (8 catches)"
+      },
+      {
+        "player": "Trey McBride",
+        "team": "Arizona Cardinals",
+        "opponent": "Philadelphia Eagles",
+        "market": "Receptions",
+        "side": "Over",
+        "line": 6.5,
+        "playerId": 4361307,
+        "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4361307.png",
+        "result": "loss",
+        "actual": "3 receptions"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "league": "NFL",
+    "ticket": "G16765376",
+    "type": "parlay",
+    "odds": 151,
+    "stake": 5,
+    "toWin": 7.59,
+    "result": "win",
+    "pl": 7.59,
+    "placedBy": "Brady",
+    "legs": [
+      {
+        "player": "Pat Bryant",
+        "team": "Denver Broncos",
+        "opponent": "Miami Dolphins",
+        "market": "Receiving Yards",
+        "side": "Over",
+        "line": 24.5,
+        "playerId": 4600981,
+        "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4600981.png",
+        "result": "win",
+        "actual": "115 receiving yards (8 catches)"
+      },
+      {
+        "player": "Bryce Young",
+        "team": "Carolina Panthers",
+        "opponent": "Minnesota Vikings",
+        "market": "Passing Touchdowns",
+        "side": "Over",
+        "line": 0.5,
+        "playerId": 4685720,
+        "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4685720.png",
+        "result": "win",
+        "actual": "2 passing TDs"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "league": "NFL",
+    "ticket": "G16765534",
+    "type": "parlay",
+    "odds": 163,
+    "stake": 5,
+    "toWin": 8.2,
+    "result": "loss",
+    "pl": -5,
+    "placedBy": "Brady",
+    "legs": [
+      {
+        "player": "Bryce Young",
+        "team": "Carolina Panthers",
+        "opponent": "Minnesota Vikings",
+        "market": "Passing Touchdowns",
+        "side": "Over",
+        "line": 0.5,
+        "playerId": 4685720,
+        "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4685720.png",
+        "result": "win",
+        "actual": "2 passing TDs"
+      },
+      {
+        "player": "Trey McBride",
+        "team": "Arizona Cardinals",
+        "opponent": "Philadelphia Eagles",
+        "market": "Receptions",
+        "side": "Over",
+        "line": 6.5,
+        "playerId": 4361307,
+        "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4361307.png",
+        "result": "loss",
+        "actual": "3 receptions"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "league": "NFL",
+    "ticket": "G16766087",
+    "type": "parlay",
+    "odds": 215,
+    "stake": 5,
+    "toWin": 10.79,
+    "result": "loss",
+    "pl": -5,
+    "placedBy": "Brady",
+    "legs": [
+      {
+        "player": "Chuba Hubbard",
+        "team": "Carolina Panthers",
+        "opponent": "Minnesota Vikings",
+        "market": "Rushing Yards",
+        "side": "Over",
+        "line": 72.5,
+        "playerId": 4241416,
+        "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4241416.png",
+        "result": "loss",
+        "actual": "51 rushing yards"
+      },
+      {
+        "player": "Hunter Henry",
+        "team": "New England Patriots",
+        "opponent": "Buffalo Bills",
+        "market": "Receptions",
+        "side": "Over",
+        "line": 2.5,
+        "playerId": 3046439,
+        "headshotUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3046439.png",
+        "result": "loss",
+        "actual": "2 receptions"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "league": "NFL",
+    "ticket": "1564741424",
+    "type": "parlay",
+    "odds": -120,
+    "stake": 24,
+    "toWin": 20,
+    "result": "pending",
+    "pl": 0,
+    "placedBy": "Brady",
+    "legs": [
+      {
+        "player": "Pittsburgh Steelers",
+        "team": "Pittsburgh Steelers",
+        "opponent": "Houston Texans",
+        "market": "+8 (6-point teaser)",
+        "side": "",
+        "line": null,
+        "result": "pending"
+      },
+      {
+        "player": "HOU/PIT",
+        "team": "Houston Texans",
+        "opponent": "Pittsburgh Steelers",
+        "market": "Under 42 (6-point teaser)",
+        "side": "",
+        "line": null,
+        "result": "pending"
+      }
+    ]
+  }
 ]
