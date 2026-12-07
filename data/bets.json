@@ -740,5 +740,37 @@
       "result": "pending"
     }
   ]
+},
+{
+  "date": "2026-12-06",
+  "league": "NFL",
+  "ticket": "1564741424",
+  "type": "parlay",
+  "odds": -120,
+  "stake": 24,
+  "toWin": 20,
+  "result": "pending",
+  "pl": 0,
+  "placedBy": "Brady",
+  "legs": [
+    {
+      "player": "Pittsburgh Steelers",
+      "team": "Pittsburgh Steelers",
+      "opponent": "Houston Texans",
+      "market": "+8 (6-point teaser)",
+      "side": "",
+      "line": null,
+      "result": "pending"
+    },
+    {
+      "player": "HOU/PIT",
+      "team": "Houston Texans",
+      "opponent": "Pittsburgh Steelers",
+      "market": "Under 42 (6-point teaser)",
+      "side": "",
+      "line": null,
+      "result": "pending"
+    }
+  ]
 }
 ]
