@@ -781,8 +781,8 @@
     "odds": -120,
     "stake": 24,
     "toWin": 20,
-    "result": "pending",
-    "pl": 0,
+    "result": "win",
+    "pl": 20,
     "placedBy": "Brady",
     "legs": [
       {
@@ -792,7 +792,8 @@
         "market": "+8 (6-point teaser)",
         "side": "",
         "line": null,
-        "result": "pending"
+        "result": "win",
+        "actual": "PIT 13, HOU 10 (Steelers won by 3, covers +8)"
       },
       {
         "player": "HOU/PIT",
@@ -801,7 +802,8 @@
         "market": "Under 42 (6-point teaser)",
         "side": "",
         "line": null,
-        "result": "pending"
+        "result": "win",
+        "actual": "Combined total 23 (under 42)"
       }
     ]
   }
